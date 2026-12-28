@@ -1,0 +1,296 @@
+{
+  "pages": [
+    {
+      "file": "main.html",
+      "description": "الصفحة الوحيدة"
+    }
+  ],
+  "styles": [
+    {
+      "file": "style.css",
+      "description": "تنسيق الصفحة"
+    }
+  ],
+  "scripts": [
+    {
+      "file": "i18n.js",
+      "description": "نصوص 4 لغات"
+    },
+    {
+      "file": "script.js",
+      "description": "المنطق والتخزين والواجهة"
+    },
+    {
+      "file": "sw.js",
+      "description": "العمل دون إنترنت"
+    }
+  ],
+  "templates": [],
+  "functions": [
+    {
+      "name": "uid",
+      "file": "script.js",
+      "description": "معرّف نصي فريد"
+    },
+    {
+      "name": "createProject",
+      "file": "script.js",
+      "description": "اسم. المخرجات: مشروع جديد بالحالات الثلاث"
+    },
+    {
+      "name": "createTask",
+      "file": "script.js",
+      "description": "مشروع، عنوان، موعد. المخرجات: مهمة جديدة في أول حالة غير منجزة"
+    },
+    {
+      "name": "doneStatus",
+      "file": "script.js",
+      "description": "حالة الإتمام في المشروع"
+    },
+    {
+      "name": "isDone",
+      "file": "script.js",
+      "description": "هل المهمة أو الفرع منجز"
+    },
+    {
+      "name": "getDeps",
+      "file": "script.js",
+      "description": "المهام التي تعتمد عليها المهمة (الموجودة فقط)"
+    },
+    {
+      "name": "isLocked",
+      "file": "script.js",
+      "description": "true إن لم تتحقق بوابة المهمة (and: كلها، or: واحدة)"
+    },
+    {
+      "name": "createsCycle",
+      "file": "script.js",
+      "description": "true إن كان ربط taskId بالمهمة depId يصنع حلقة"
+    },
+    {
+      "name": "whyBlocked",
+      "file": "script.js",
+      "description": "مفتاح نص المنع، أو '' إن كان تغيير حالة المهمة مسموحاً"
+    },
+    {
+      "name": "syncParents",
+      "file": "script.js",
+      "description": "يزامن المهام الكبيرة مع فروعها حتى يستقر المشروع"
+    },
+    {
+      "name": "awardPoints",
+      "file": "script.js",
+      "description": "يمنح نقاط كل مهمة منجزة مرة واحدة. المخرجات: المهام المكافأة الآن ونقاطها"
+    },
+    {
+      "name": "deadlineState",
+      "file": "script.js",
+      "description": "'late' أو 'soon' (أقل من يوم) أو ''"
+    },
+    {
+      "name": "stampDone",
+      "file": "script.js",
+      "description": "يسجل وقت إتمام كل مهمة، ويمسحه إن أعيد فتحها"
+    },
+    {
+      "name": "lastWeek",
+      "file": "script.js",
+      "description": "عدد المهام المنجزة في كل يوم من آخر 7 أيام (الأخير هو اليوم)"
+    },
+    {
+      "name": "filterTasks",
+      "file": "script.js",
+      "description": "المهام المطابقة للبحث والأولوية، مرتبة بالأولوية ثم الموعد"
+    },
+    {
+      "name": "normalizeState",
+      "file": "script.js",
+      "description": "نسخة صالحة من البيانات مع الحقول الناقصة (للبيانات القديمة والمستعادة)، أو null"
+    },
+    {
+      "name": "progress",
+      "file": "script.js",
+      "description": "نسبة المهام المنجزة 0-100"
+    },
+    {
+      "name": "removeTask",
+      "file": "script.js",
+      "description": "يحذف مهمة ويزيل روابطها"
+    },
+    {
+      "name": "removeStatus",
+      "file": "script.js",
+      "description": "يحذف حالة غير منجزة وينقل ما فيها إلى moveToId"
+    },
+    {
+      "name": "loadState",
+      "file": "script.js",
+      "description": "البيانات المحفوظة أو بداية جديدة"
+    },
+    {
+      "name": "saveState",
+      "file": "script.js",
+      "description": "يحفظ البيانات. المخرجات: نجاح الحفظ"
+    },
+    {
+      "name": "t",
+      "file": "script.js",
+      "description": "مفتاح. المخرجات: النص باللغة الحالية"
+    },
+    {
+      "name": "statusName",
+      "file": "script.js",
+      "description": "اسم الحالة (المخصص أو المترجم)"
+    },
+    {
+      "name": "el",
+      "file": "script.js",
+      "description": "وسم، خصائص، أبناء. المخرجات: عنصر (النصوص تُدرج كنص لا كـ HTML)"
+    },
+    {
+      "name": "icon",
+      "file": "script.js",
+      "description": "أيقونة SVG من القائمة الثابتة"
+    },
+    {
+      "name": "button",
+      "file": "script.js",
+      "description": "زر"
+    },
+    {
+      "name": "select",
+      "file": "script.js",
+      "description": "قائمة اختيار"
+    },
+    {
+      "name": "bar",
+      "file": "script.js",
+      "description": "شريط تقدم"
+    },
+    {
+      "name": "activeProject",
+      "file": "script.js",
+      "description": "المشروع المفتوح"
+    },
+    {
+      "name": "toast",
+      "file": "script.js",
+      "description": "يعرض رسالة، مع زر تراجع اختياري"
+    },
+    {
+      "name": "confetti",
+      "file": "script.js",
+      "description": "قصاصات احتفال"
+    },
+    {
+      "name": "commit",
+      "file": "script.js",
+      "description": "ينفذ تغييراً ثم يطبق القواعد ويحفظ ويعيد الرسم"
+    },
+    {
+      "name": "commitWithUndo",
+      "file": "script.js",
+      "description": "تغيير يمكن التراجع عنه"
+    },
+    {
+      "name": "moveTask",
+      "file": "script.js",
+      "description": "يغير حالة مهمة إن سمحت القواعد"
+    },
+    {
+      "name": "taskCard",
+      "file": "script.js",
+      "description": "بطاقة مهمة"
+    },
+    {
+      "name": "addSample",
+      "file": "script.js",
+      "description": "يضيف مشروعاً تجريبياً يوضح المزايا"
+    },
+    {
+      "name": "projectsView",
+      "file": "script.js",
+      "description": "شاشة المشاريع"
+    },
+    {
+      "name": "columns",
+      "file": "script.js",
+      "description": "أعمدة Kanban حسب البحث والأولوية"
+    },
+    {
+      "name": "boardView",
+      "file": "script.js",
+      "description": "شاشة اللوحة مع البحث"
+    },
+    {
+      "name": "statsView",
+      "file": "script.js",
+      "description": "شاشة الإحصاءات والأوسمة والمكافآت"
+    },
+    {
+      "name": "restore",
+      "file": "script.js",
+      "description": "يستعيد البيانات من ملف النسخة الاحتياطية"
+    },
+    {
+      "name": "settingsView",
+      "file": "script.js",
+      "description": "شاشة الإعدادات"
+    },
+    {
+      "name": "applyPreferences",
+      "file": "script.js",
+      "description": "يطبق اللغة والاتجاه والمظهر ونصوص الهيكل الثابت"
+    },
+    {
+      "name": "render",
+      "file": "script.js",
+      "description": "يرسم الشاشة الحالية"
+    },
+    {
+      "name": "showDialog",
+      "file": "script.js",
+      "description": "يفتح النافذة بمحتوى جديد"
+    },
+    {
+      "name": "closeDialog",
+      "file": "script.js",
+      "description": "يغلق النافذة"
+    },
+    {
+      "name": "askName",
+      "file": "script.js",
+      "description": "نافذة إدخال اسم ثم تستدعي onSave"
+    },
+    {
+      "name": "newProject",
+      "file": "script.js",
+      "description": "إنشاء مشروع"
+    },
+    {
+      "name": "newTask",
+      "file": "script.js",
+      "description": "إنشاء مهمة في المشروع المفتوح"
+    },
+    {
+      "name": "openTask",
+      "file": "script.js",
+      "description": "يفتح تفاصيل مهمة"
+    },
+    {
+      "name": "drawTaskDialog",
+      "file": "script.js",
+      "description": "يرسم نافذة تفاصيل المهمة"
+    },
+    {
+      "name": "statusesDialog",
+      "file": "script.js",
+      "description": "نافذة تخصيص حالات المشروع"
+    },
+    {
+      "name": "initPage",
+      "file": "script.js",
+      "description": "نقطة البداية"
+    }
+  ]
+}
